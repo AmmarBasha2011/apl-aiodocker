@@ -1,0 +1,20 @@
+{
+  "name": "aiodocker",
+  "package": "aiodocker",
+  "version": "1.0.0",
+  "title": "مكتبة aiodocker — مكتبة aiodocker للغة APL للغة APL",
+  "description": "مكتبة aiodocker للغة APL. كلمات عربية للغة APL تلف حزمة aiodocker.",
+  "entry": "aiodocker_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiodocker"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiodocker"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiodocker"
+}
