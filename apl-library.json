@@ -3,7 +3,7 @@
  "package": "aiodocker",
  "version": "1.0.0",
  "title": "مكتبة aiodocker للغة APL",
- "description": "مكتبة aiodocker للغة APL. كلمات عربية للغة APL تلف حزمة aiodocker.",
+ "description": "التعامل مع Docker عبر HTTP بشكل غير متزامن بأسماء عربية: الحاويات وإعداداتها وقراءة بياناتها.",
  "entry": "aiodocker_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
